@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|d:\\softbrilliance\\profiling\\profiling\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|solutionrelative:services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|d:\\softbrilliance\\profiling\\profiling\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|d:\\softbrilliance\\profiling\\profiling\\testk6.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|solutionrelative:testk6.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|d:\\softbrilliance\\profiling\\profiling\\controllers\\profilingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|solutionrelative:controllers\\profilingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|d:\\softbrilliance\\profiling\\profiling\\dtos\\cargaalta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B677F47-D8AB-5FBE-F281-540AF68EF212}|Profiling.csproj|solutionrelative:dtos\\cargaalta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderService.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Services\\OrderService.cs*",
+              "RelativeToolTip": "Services\\OrderService.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T04:39:46.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T17:28:20.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProfilingController.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Controllers\\ProfilingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfilingController.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Controllers\\ProfilingController.cs",
+              "RelativeToolTip": "Controllers\\ProfilingController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T17:18:24.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "testK6.js",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\testK6.js",
+              "RelativeDocumentMoniker": "testK6.js",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\testK6.js",
+              "RelativeToolTip": "testK6.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-23T21:37:34.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CargaAlta.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Dtos\\CargaAlta.cs",
+              "RelativeDocumentMoniker": "Dtos\\CargaAlta.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\profiling\\Profiling\\Dtos\\CargaAlta.cs",
+              "RelativeToolTip": "Dtos\\CargaAlta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T20:42:13.608Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
